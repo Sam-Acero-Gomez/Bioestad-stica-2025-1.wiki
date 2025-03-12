@@ -33,3 +33,30 @@ Coeficientes en un Modelo Logístico Binomial
 Interpretación con Odds Ratio (Razón de Momios)
 
 Dado que interpretar los coeficientes directamente puede ser difícil, se transforman usando la función exp() para obtener los odds ratio:
+
+exp(coef(modelo_logistico))
+
+¿Qué es el Odds Ratio?
+
+El odds ratio (OR) indica cuántas veces más (o menos) probable es que ocurra el evento de interés por cada unidad adicional en la variable independiente.
+	•	OR > 1: La variable aumenta la probabilidad del evento.
+	•	OR < 1: La variable disminuye la probabilidad del evento.
+	•	OR = 1: No hay efecto significativo.
+
+Ejemplo de Interpretación del Odds Ratio
+
+Supongamos que el resultado de exp(coef(modelo_logistico)) es el siguiente:
+<img width="149" alt="Screenshot 2025-03-12 at 11 58 53 AM" src="https://github.com/user-attachments/assets/22dbf9d1-6d37-492a-b20b-d2efb2cb6295" />
+
+	•	El OR = 1.25 para la temperatura indica que por cada aumento de 1°C en la temperatura, la probabilidad de que la especie esté presente aumenta en un 25%.
+	•	El OR = 0.85 para la humedad indica que por cada unidad adicional en la humedad, la probabilidad de presencia de la especie disminuye en un 15%.
+	•	El OR = 1.10 para el pH del suelo indica que por cada aumento de una unidad en el pH, la probabilidad de presencia de la especie aumenta en un 10%.
+
+⸻
+
+Resumen de Puntos Clave
+
+✅ En un modelo lineal múltiple, observa el valor p, el Estimate y el R² para evaluar el ajuste y la significancia de las variables.
+✅ En un modelo logístico binomial, utiliza el Odds Ratio para interpretar claramente cómo cada variable influye en la probabilidad del evento.
+✅ En ambos casos, un valor p menor a 0.05 suele indicar significancia estadística.
+
