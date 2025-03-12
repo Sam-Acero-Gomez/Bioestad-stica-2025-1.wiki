@@ -50,9 +50,9 @@ Supongamos que el resultado de exp(coef(modelo_logistico)) es el siguiente:
 
 ⸻
 
-El OR = 1.25 para la temperatura indica que por cada aumento de 1°C en la temperatura, la probabilidad de que la especie esté presente aumenta en un 25%.
-El OR = 0.85 para la humedad indica que por cada unidad adicional en la humedad, la probabilidad de presencia de la especie disminuye en un 15%.
-El OR = 1.10 para el pH del suelo indica que por cada aumento de una unidad en el pH, la probabilidad de presencia de la especie aumenta en un 10%.
+* El OR = 1.25 para la temperatura indica que por cada aumento de 1°C en la temperatura, la probabilidad de que la especie esté presente aumenta en un 25%.
+* El OR = 0.85 para la humedad indica que por cada unidad adicional en la humedad, la probabilidad de presencia de la especie disminuye en un 15%.
+* El OR = 1.10 para el pH del suelo indica que por cada aumento de una unidad en el pH, la probabilidad de presencia de la especie aumenta en un 10%.
 
 ⸻
 
