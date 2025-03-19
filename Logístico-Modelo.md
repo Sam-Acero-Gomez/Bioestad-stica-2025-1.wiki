@@ -1,4 +1,6 @@
-[datosTitan.xlsx](https://github.com/user-attachments/files/19347827/datosTitan.xlsx)
+#NO [datosTitan.xlsx](https://github.com/user-attachments/files/19347827/datosTitan.xlsx)
+[datosTitan.xlsx](https://github.com/user-attachments/files/19350056/datosTitan.xlsx)
+
 ## código
 head(datosTitan)
 
