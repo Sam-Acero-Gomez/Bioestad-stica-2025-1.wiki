@@ -6,6 +6,8 @@ output:
   html_document:
     toc: true
     code_folding: hide
+[Viceo PCA](https://youtu.be/7My_PBhxeP4?si=MwbpOYyk3k0NBL4B)
+https://youtu.be/7My_PBhxeP4?si=MwbpOYyk3k0NBL4B
 ---
 
 # Panel 1: ¡Bienvenida a la Aventura! 🦸‍♂️
