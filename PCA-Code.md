@@ -1,5 +1,5 @@
 ---
-title: "El Gran Cómic del PCA: Aventuras en el Mundo de los Datos"
+"El Gran Cómic del PCA: Aventuras en el Mundo de los Datos"
 author: "Profesor Alejandro Sánchez"
 date: "2025-03-26"
 output:
