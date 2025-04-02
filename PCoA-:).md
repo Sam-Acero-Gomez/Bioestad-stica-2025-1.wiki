@@ -3,7 +3,7 @@
 # ¿Cuando usar PCoA y no PCA?
 
 # Ejemplos de primera mano
-'''
+```
 library(vegan)
 library(ggpubr)
 library(dplyr)
@@ -167,7 +167,7 @@ ggscatter(FamiliesPCoA, x= "pcoa1", y= "pcoa2", color = "Habitat", size=8, shape
 
 ggplot(GeneraPCoA, aes(x=pcoa1, y=pcoa2, fill=Habitat)) + geom_point(size=8, shape=18) + 
   theme_pubr() + scale_fill_manual(name="Legend", values = c("Alto" = "red","Medio" = "blue","Bajo" = "green"))
-'''
+```
 
 
 # Papers de ejemplo
