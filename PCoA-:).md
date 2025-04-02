@@ -1,4 +1,5 @@
 # ¿Que es la PCoA?
+El Análisis de Coordenadas Principales (PCoA) es una técnica que mapea las similitudes o diferencias relativas entre muestras en un plano bidimensional para su visualización. Se puede utilizar cualquier medida de distancia para realizarlo (Bray-Curtis, UniFrac ponderada y no ponderada, Jensen-Shannon, etc), en cualquier caso, el PCoA mostrará los ejes en función de la tasa de contribución, y las coordenadas permitiran visualizar agrupaciones, que implicarian similitud entre muestras, y distancias entre muestras y/o agrupaciones de estas.
 
 # ¿Cuando usar PCoA y no PCA?
 
