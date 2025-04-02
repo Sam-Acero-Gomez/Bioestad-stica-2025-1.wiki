@@ -168,6 +168,6 @@ ggscatter(FamiliesPCoA, x= "pcoa1", y= "pcoa2", color = "Habitat", size=8, shape
 ggplot(GeneraPCoA, aes(x=pcoa1, y=pcoa2, fill=Habitat)) + geom_point(size=8, shape=18) + 
   theme_pubr() + scale_fill_manual(name="Legend", values = c("Alto" = "red","Medio" = "blue","Bajo" = "green"))
 ```
-
+![screenshot_1743619600240.png](<https://media-hosting.imagekit.io/7abc67a1407e4f36/screenshot_1743619600240.png?Expires=1838227600&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=qTYwnCY~4xTPMokSzsrtDUB-Azn5clGRUNroV95NnDU~1gUGlh4xlKYbOYSVT6SSXHqWQ4HrA15wJJOioh0fC3Z9VT~O4Jm7cqpuL1MIkxbZ9DiqOEobYcz1~OX6ItfWSFDYbhO9zcco~X8iguhHXd~5LfFy~h6RgkVIAkdyRYOZCSdUPxRxHtcdGcVzKkIVfu8kh8D8zIVXU0M~l4Mco9j5EBcLyvhgWjeIqDBPyUmIbAc0eGVUSpzoOovhSFf9otr1q7JHFl5RRCUaiRaNeDaV7VS621dZtf8qbBy0exA05fiyXVPhoOlWEWHAgzMzeGMDYOISFgF8NJcuWG-45g__>)
 
 # Papers de ejemplo
