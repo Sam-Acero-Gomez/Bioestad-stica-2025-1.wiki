@@ -2,6 +2,7 @@
 El Análisis de Coordenadas Principales (PCoA) es una técnica que mapea las similitudes o diferencias relativas entre muestras en un plano bidimensional para su visualización. Se puede utilizar cualquier medida de distancia para realizarlo (Bray-Curtis, UniFrac ponderada y no ponderada, Jensen-Shannon, etc), en cualquier caso, el PCoA mostrará los ejes en función de la tasa de contribución, y las coordenadas permitiran visualizar agrupaciones, que implicarian similitud entre muestras, y distancias entre muestras y/o agrupaciones de estas.
 
 # ¿Cuando usar PCoA y no PCA?
+Es mejor utilizar el PCoA cuando se estan evaluando matrices de distancia, por ejemplo cuando se va a evaluar diversidad de especies con medidas como la alfa o beta diversidad, esto es porque el PCoA preserva las distancias originales entre las muestras, por lo que se puede comprender las diferencias y similitudes que estas tienen. Tambien, la PCoA es ideal para cuando los datos que se tienen no son metricos y/o numericos, como suele ocurrir en estudios de ecología o microbiología. 
 
 # Ejemplos de primera mano
 [AbundanciasGeneros(Sheet1).csv](https://github.com/user-attachments/files/19573897/AbundanciasGeneros.Sheet1.csv)
