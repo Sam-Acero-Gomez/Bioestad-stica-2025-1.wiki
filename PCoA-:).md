@@ -182,3 +182,8 @@ ggplot(GeneraPCoA, aes(x=pcoa1, y=pcoa2, fill=Habitat)) + geom_point(size=8, sha
 ![screenshot_1743619600240.png](<https://media-hosting.imagekit.io/7abc67a1407e4f36/screenshot_1743619600240.png?Expires=1838227600&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=qTYwnCY~4xTPMokSzsrtDUB-Azn5clGRUNroV95NnDU~1gUGlh4xlKYbOYSVT6SSXHqWQ4HrA15wJJOioh0fC3Z9VT~O4Jm7cqpuL1MIkxbZ9DiqOEobYcz1~OX6ItfWSFDYbhO9zcco~X8iguhHXd~5LfFy~h6RgkVIAkdyRYOZCSdUPxRxHtcdGcVzKkIVfu8kh8D8zIVXU0M~l4Mco9j5EBcLyvhgWjeIqDBPyUmIbAc0eGVUSpzoOovhSFf9otr1q7JHFl5RRCUaiRaNeDaV7VS621dZtf8qbBy0exA05fiyXVPhoOlWEWHAgzMzeGMDYOISFgF8NJcuWG-45g__>)
 
 # Papers de ejemplo
+Wang, L.-L., Zhang, F.-Y., Dong, W.-W., Wang, C.-L., Liang, X.-Y., Suo, L.-L., … Zhao. (2020). A novel approach for the forensic diagnosis of drowning by microbiological analysis with next-generation sequencing and unweighted UniFrac-based PCoA. International Journal of Legal Medicine, 134(6), 2149–2159. doi:10.1007/s00414-020-02358-1 
+[10.1007@s00414-020-02358-1.pdf](https://github.com/user-attachments/files/19574292/10.1007%40s00414-020-02358-1.pdf)
+
+Kim, W. J., Kim, D. S., Kim, S. H., Kim, J.-B., Goh, E. J., & Kang, S.-Y. (2010). Analysis of genetic similarity detected by AFLP and PCoA among genotypes of kenaf (Hibiscus cannabinus L.). Journal of Crop Science and Biotechnology, 13(4), 243–249. doi:10.1007/s12892-010-0092-x 
+[kim2010.pdf](https://github.com/user-attachments/files/19574306/kim2010.pdf)
